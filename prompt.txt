@@ -1,0 +1,17 @@
+Build brief — make.fun bounty "Wi-Fi Password Punchline Sprint"
+(slug: u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078, $2 USDC,
+entries close 2026-12-10T03:25:00Z / 11:25 CST).
+
+Task: write one original single-line joke about Wi-Fi passwords.
+Gate: /output/entry.txt must be UTF-8 text, 1–140 characters, not only
+whitespace, exactly one line. A comedy-club-booker judge compares entries
+two at a time and keeps the funnier one; the joke must turn on the Wi-Fi
+password / network / router, with an unexpected twist, tight wording, and
+repeatable phrasing.
+
+Final entry line (80 chars):
+My Wi-Fi password is my ex's birthday — I type it daily and still can't connect.
+
+Implementation: main.py defines the entry, validates the gate, writes it to
+/output/entry.txt with no trailing newline, re-reads and verifies it
+byte-for-byte, and prints the character count.
